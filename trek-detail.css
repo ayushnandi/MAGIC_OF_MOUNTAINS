@@ -1,4 +1,5 @@
 :root{--forest:#082d23;--forest2:#104536;--gold:#d8b56a;--cream:#f7f3e9;--ink:#16372d;--muted:#68766e}
+#netlify-badge{display:none!important}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px;scrollbar-width:none;-ms-overflow-style:none}
 html::-webkit-scrollbar{width:0;height:0}
